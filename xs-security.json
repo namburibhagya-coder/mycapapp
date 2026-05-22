@@ -1,0 +1,57 @@
+{
+  "xsappname": "My First Micro Service",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Display",
+      "description": "display"
+    },
+    {
+      "name": "$XSAPPNAME.Edit",
+      "description": "edit"
+    },
+    {
+      "name": "$XSAPPNAME.Delete",
+      "description": "delete"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "spiderman",
+      "description": "Bank Name which will control Row level security",
+      "valueType": "string"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "Viewer",
+      "description": "View all pos and employees data",
+      "default-role-name": "Viewer: Authorized to Read All pos and employee data",
+      "scope-references": [
+        "$XSAPPNAME.Display"
+      ],
+      "attribute-references": [
+        {
+          "name": "spiderman"
+        }
+      ]
+    },
+    {
+      "name": "Editor",
+      "description": "Edit, delete all pos and employee data",
+      "scope-references": [
+        "$XSAPPNAME.Edit",
+        "$XSAPPNAME.Delete"
+      ]
+    }
+  ],
+  "authorities": [
+    "$ACCEPT_GRANTED_AUTHORITIES"
+  ],
+  "oauth2-configuration": {
+    "token-validity": 9000,
+    "redirect-uris": [
+      "https://*.cfapps.us10-001.hana.ondemand.com/login/callback"
+    ]
+  },
+  "xsenableasyncservice": "true"
+}

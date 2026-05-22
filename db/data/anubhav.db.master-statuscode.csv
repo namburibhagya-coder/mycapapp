@@ -1,0 +1,8 @@
+code,value
+N,New
+I,In Progress
+C,Completed
+P,Pending
+A,Approved
+X,Rejected
+D,Delivered

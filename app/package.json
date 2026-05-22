@@ -1,0 +1,25 @@
+{
+  "name": "mycapapp-ui",
+  "version": "1.0.0",
+  "description": "My First app with app router to BTP ",
+  "keywords": [
+    "CAP",
+    "FIORI",
+    "APP",
+    "Router"
+  ],
+  "license": "ISC",
+  "author": "Bhagya Lakshmi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node node_modules/@sap/approuter/approuter.js"
+  },
+  "dependencies": {
+    "@sap/approuter": "^22.0.0"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^9"
+  }
+}
