@@ -71,7 +71,7 @@ Authorization: Basic Bhagya:Welcome1
 Content-Type: application/json
 
 {
-  "nameFirst": "Chistiano",
+  "nameFirst": "Chistiano1",
   "nameMiddle": null,
   "nameLast": "Ronaldo",
   "nameInitials": null,
@@ -81,7 +81,7 @@ Content-Type: application/json
   "email": "christiano@sap.com",
   "loginName": "RONALDOCH",
   "Currency_code": "EUR",
-  "salaryAmount": 1000000,
+  "salaryAmount": 100000,
   "accountNumber": "7766554433",
   "bankId": "121000",
   "bankName": "My Bank of Scotland"

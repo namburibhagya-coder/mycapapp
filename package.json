@@ -45,7 +45,9 @@
           "kind": "mocked",
           "users": {
             "Bhagya": {
-              "password": "Welcome1",
+              "tenant":   "t1",
+              "password": "Welcome1",            
+              
               "roles": [
                 "Display",
                 "Edit"
@@ -55,9 +57,11 @@
               }
             },
             "Renuka": {
+              "tenant":   "t2",
               "password": "renuka",
               "roles": [
-                "Editor"
+                "Display",
+                "Edit"
               ]
             }
           }
